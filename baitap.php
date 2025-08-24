@@ -10,6 +10,6 @@
         $result = rtrim($str, $str[strlen($str)-1]);
         echo "Chuỗi sau khi loại bỏ ký tự cuối: " . $result;
         ?>
-
+asdadadadasdasd
 </body>
 </html>
